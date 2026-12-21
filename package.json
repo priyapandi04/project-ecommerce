@@ -1,0 +1,28 @@
+{
+  "name": "morrow-storefront",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "dev:api": "npm --prefix server run dev",
+    "start:api": "npm --prefix server start",
+    "test:api": "npm --prefix server test",
+    "test:api:db": "npm --prefix server run test:db",
+    "seed:api": "npm --prefix server run seed",
+    "create:admin": "npm --prefix server run create:admin"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "axios": "^1.7.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.8",
+    "vite": "^6.0.7"
+  }
+}
